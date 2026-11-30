@@ -1,0 +1,18 @@
+# Secretos
+.env
+
+# Backend (Spring Boot / Maven)
+libros-backend/target/
+libros-backend/.idea/
+libros-backend/*.iml
+
+# Frontend (Angular)
+libros-frontend/node_modules/
+libros-frontend/dist/
+libros-frontend/.angular/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
